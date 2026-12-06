@@ -233,5 +233,4 @@ st.caption(
     f"My Matches | Season {season}-{season + 1} | API Ninjas"
 )
 
-
-
+                
